@@ -74,16 +74,15 @@
 
 ## 빈 줄
 - 모든 파일은 빈 줄로 끝나도록 한다.
-- MARK 구문 위와 아래에는 공백을 삽입한다.
+- MARK 구문 위에는 공백을 삽입한다.
   ```swift
-  // MARK: - Layout
 
+  // MARK: - Layout
   override func layoutSubviews() {
     // doSomething()
   }
 
   // MARK: - Methods
-
   override func menuButtonDidTap() {
     // doSomething()
   }
@@ -334,8 +333,8 @@
   ```
 - MARK주석 사용 시,  `-(하이픈)`을 사용해 연관된 코드를 구분짓는다.
   ```swift
-  // MARK: - Init
 
+  // MARK: - Init
   override init(frame: CGRect) {
     // doSomething()
   }
@@ -345,7 +344,6 @@
   }
 
   // MARK: Layout
-
   override func layoutSubviews() {
     // doSomething()
   }
@@ -392,13 +390,11 @@
   }
 
   // MARK: - UITableViewDataSource
-
   extension MyViewController: UITableViewDataSource {
     // ...
   }
 
   // MARK: - UITableViewDelegate
-
   extension MyViewController: UITableViewDelegate {
     // ...
   }
@@ -437,25 +433,21 @@ import UIKit
 final class ViewController: UIViewController {
 
   // MARK: - Properties
-
   private var datum = [String]()
 
   // MARK: - Enum
-    
   private enum Metric {
     case ~
     case ~
   }
 
   // MARK: - Views
-
   private let label: UILabel = {
     $0.text = ""
     return $0
   }(UILabel())
 
   // MARK: - LifeCycle
-
   override func viewDidLoad() {
     super.viewDidLoad()
 
@@ -464,7 +456,6 @@ final class ViewController: UIViewController {
   }
 
   // MARK: - Methods
-  
   private func layout() {
     view.addSubview(label)
     label.snp.makeConstraints {
